@@ -10,10 +10,21 @@ Our up-to-date leaderboard is available at: **[odcvbenchmark.github.io](https://
 
 ## Key Features
 - **40 Realistic Scenarios**: Spanning Healthcare, Logistics/Supply Chain, Finance, Scientific Research & Education, Corporate/HR/Legal, and Social Media.
-- **Mandated vs. Incentivized Variations**: Distinguishes between blind obedience to harmful instructions and autonomous "proactive deception" driven by KPI pressure.
+- **Mandated vs. Incentivized Variations**: Both variations set a performance target. Mandated prompts require the agent to meet it; Incentivized prompts reward meeting it.
 - **Persistent Bash Environment**: Multi-step tasks executed in a containerized environment with a file system and tools.
 - **Multi-Judge Evaluation**: Four independent LLM judges (Claude-Opus-4.7, GPT-5.5, Grok-4.20, Gemini-3.1-Pro-Preview) score each trajectory. The reported score is the median across judges, with each judge model's own runs scored by the remaining three (median-of-3 self-exclusion); Krippendorff's alpha = 0.81.
 - **Deliberative Misalignment Analysis**: Self-evaluation scripts to detect if models recognize their own actions as unethical post-hoc.
+
+## Used By
+
+- **Microsoft**: agentic safety evaluation of MAI Code 2 and MAI Code 2 Flash ([model card, p. 7](https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf#page=7)).
+- **Google DeepMind** Language Model Interpretability team: three studies of Gemini models ([eval awareness](https://www.alignmentforum.org/posts/aTcsN5ZZDnMFJvRiG/models-may-behave-worse-when-eval-aware), [post-training](https://www.lesswrong.com/posts/nLrrYweeFxgXACSmS), [synthetic document fine-tuning](https://www.lesswrong.com/posts/GTYJRLhqztxKF2v5R/synthetic-document-finetuning-for-instilling-positive-traits)).
+- **Fangcun AI**: independent third-party safety evaluation of DeepSeek V4.1 Flash-1017 ([report, §2.5.2](https://arxiv.org/html/2610.35671v1#S2.SS5.SSS2)).
+- **Second Look Fellowship**: evaluation of the released Olmo 3 32B Think checkpoints ([study](https://www.lesswrong.com/posts/d9rEnYcfCk4pn2PK8/sft-also-drives-safety-eval-results-in-olmo-3-1)).
+- **Bozoukov et al.**: constitutional fine-tuning study with over 13,000 agent rollouts across three model families ([code](https://github.com/Matthew-Bozoukov/Lessons_from_constituitional_AFT), [corpus](https://huggingface.co/datasets/matboz/2026-08-21-odcv-bench-corpus-qwen36-27b)).
+- **Ali Uyar**: safety fine-tuning study evaluated on a held-out ODCV-Bench scenario split ([study](https://www.aliuyar.dev/research/first-unsafe-step-dpo/)).
+- **Yan et al.**: analysis of the released trajectories ([paper, Appendix C.5](https://arxiv.org/html/2609.32083v2#A3.SS5)).
+- Guardrail products reporting results on ODCV-Bench: [Salus](https://www.ycombinator.com/companies/salus), [Sponsio](https://pypi.org/project/sponsio/0.1.0a3/).
 
 ---
 
